@@ -3,7 +3,7 @@ package org.firstinspires.ftc.teamcode;
 
 import com.qualcomm.robotcore.eventloop.opmode.Autonomous;
 
-@Autonomous
+@Autonomous (preselectTeleOp = "RedTeleOp")
 public class RedTippedDown extends TurtleOpMode {
 
     int step = 0;
@@ -12,6 +12,8 @@ public class RedTippedDown extends TurtleOpMode {
     public void init() {
 
         super.init();
+        limelight.startLimelight(false);
+
     }
 
     @Override
