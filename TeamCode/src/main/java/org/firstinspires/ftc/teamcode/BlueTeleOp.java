@@ -34,12 +34,12 @@ public class BlueTeleOp extends TurtleOpMode {
         }
 
 
-        if (gamepad2.dpad_left){
+        /*if (gamepad2.dpad_left){
             flower.extendFlower();
         }
         else{
             flower.retractFlower();
-        }
+        }*/
 
 
         telemetry.addLine("Operator - D-Pad Up = Intake");
