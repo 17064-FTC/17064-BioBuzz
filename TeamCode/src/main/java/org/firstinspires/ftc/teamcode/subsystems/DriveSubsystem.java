@@ -18,7 +18,7 @@ public class DriveSubsystem {
     double autoMoveKP = 0.04, autoStrafeKP = 0.08,   autoTurnKP = 0.01;
     double autoMoveTolerance = 1, autoTurnTolerance = 1;
     double forwardOffset = 0, leftOffset = 0, turnOffset = 0;
-    double forwardPodOffset = 6.25, leftPodOffset = -1;
+    double forwardPodOffset = 6.25, leftPodOffset = -5;
 
     /**
      * Assumes Drive Motors are configured as leftFront, rightFront, leftRear, and rightRear
