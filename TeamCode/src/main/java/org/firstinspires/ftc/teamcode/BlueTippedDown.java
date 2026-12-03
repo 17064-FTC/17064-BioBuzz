@@ -27,7 +27,7 @@ public class BlueTippedDown extends TurtleOpMode {
 
         Step 0000 = Start auto
             0000 - Reset Gyro
-            0010 - Delay start of code
+            0010 - Delay start of auto for partner to tip hive
         Step 1000 = Shoot preloads
             1010 - Start Shooter
             1020 - Wait 2 Seconds

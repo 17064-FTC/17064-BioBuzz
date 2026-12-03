@@ -16,7 +16,7 @@ public class RedTeleOp extends TurtleOpMode {
     public void loop() {
         super.loop();
 
-        if (gamepad1.right_bumper){
+        if (gamepad1.a){
             drive.fieldCentricDrive(-gamepad1.left_stick_y * 0.3, gamepad1.left_stick_x * 0.3 , limelight.getTX() * 0.03);
         } else {
             drive.fieldCentricDrive(-gamepad1.left_stick_y, gamepad1.left_stick_x, gamepad1.right_stick_x);
@@ -34,12 +34,12 @@ public class RedTeleOp extends TurtleOpMode {
         }
 
 
-        /*if (gamepad2.dpad_left){
+        if (gamepad2.dpad_left){
             flower.extendFlower();
         }
         else{
             flower.retractFlower();
-        }*/
+        }
 
 
         telemetry.addLine("Operator - D-Pad Up = Intake");

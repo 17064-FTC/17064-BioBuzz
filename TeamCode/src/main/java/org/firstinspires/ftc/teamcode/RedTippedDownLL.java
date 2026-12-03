@@ -22,19 +22,22 @@ public class RedTippedDownLL extends TurtleOpMode
     public void loop() {
         super.loop();
         telemetry.addLine("Step: " + step);
+
       if (step == 0) {
-          if (limelight.getTX() != 0)
-              step = 1;
+          timer.reset();
+          drive.zeroGyro();
+          step = 1;
+
+
       }
       else if (step == 1) {
-            timer.reset();
-            drive.zeroGyro();
-            step = 11;
-      /*  } else if (step == 5) {
+          if (limelight.getTX() != 0) {
+              step = 11;
+          }
+          else if (timer.seconds() >= 20){
+              step = 20;
+          }
 
-                step = 11;
-
-            }*/
         } else if (step == 11) {
 
             shooter.startPollenShooter();
