@@ -77,7 +77,7 @@ public class BlueTippedDown extends TurtleOpMode {
 
         } else if (step == 1040) {
 
-            if (timer.seconds() >= 4) {
+            if (timer.seconds() >= 6) {
                 step = 1050;
 
             }
@@ -108,7 +108,7 @@ public class BlueTippedDown extends TurtleOpMode {
 
         } else if (step == 2030) {
 
-            drive.autoMove(0, 43, 0);
+            drive.autoMove(0, 49, 0);
 
             if (drive.isRobotAtTarget()) {
                 timer.reset();

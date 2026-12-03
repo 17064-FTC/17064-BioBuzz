@@ -16,7 +16,7 @@ public class ShooterSubsystem {
 
 
     public static double ShootPollenPower = 0.5;
-    public static double ShootPollenVelocity = 1200;
+    public static double ShootPollenVelocity = 1150;
     public static double ShootNectarPower = 0.5;
 
     public ShooterSubsystem(Telemetry telemetry, HardwareMap hardwareMap){

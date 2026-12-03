@@ -56,7 +56,7 @@ public class RedTippedDown extends TurtleOpMode {
 
         } else if (step == 14) {
 
-            if (timer.seconds() >= 4) {
+            if (timer.seconds() >= 6) {
                 step = 15;
 
             }
@@ -87,7 +87,7 @@ public class RedTippedDown extends TurtleOpMode {
 
         } else if (step == 30) {
 
-            drive.autoMove(0, 43, 0);
+            drive.autoMove(0, 49, 0);
 
             if (drive.isRobotAtTarget()) {
                 timer.reset();

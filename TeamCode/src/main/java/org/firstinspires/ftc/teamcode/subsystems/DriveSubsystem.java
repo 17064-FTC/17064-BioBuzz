@@ -84,7 +84,7 @@ public class DriveSubsystem {
     }
 
     public double getLeftPose() {
-        double returnDistance = rearLeft.getCurrentPosition();
+        double returnDistance = -rearLeft.getCurrentPosition();
         returnDistance /= 505; //TODO: Determine Ticks Per Inch
         returnDistance += gyro.getRobotYawPitchRollAngles().getYaw(AngleUnit.RADIANS) * leftPodOffset;
         returnDistance -= leftOffset;

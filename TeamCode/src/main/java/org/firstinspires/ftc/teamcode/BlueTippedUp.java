@@ -54,7 +54,7 @@ public class BlueTippedUp extends TurtleOpMode {
 
         } else if (step == 14) {
 
-            if (timer.seconds() >= 4) {
+            if (timer.seconds() >= 6) {
                 step = 15;
 
             }
