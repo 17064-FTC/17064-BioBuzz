@@ -34,7 +34,7 @@ public class RedTippedDownLL extends TurtleOpMode
           if (limelight.getTX() != 0) {
               step = 11;
           }
-          else if (timer.seconds() >= 20){
+          else if (timer.seconds() >= 15){
               step = 20;
           }
 

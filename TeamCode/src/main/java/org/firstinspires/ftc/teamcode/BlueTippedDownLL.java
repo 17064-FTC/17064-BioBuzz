@@ -50,8 +50,8 @@ public class BlueTippedDownLL extends TurtleOpMode {
             if (limelight.getTX() != 0){
                 step = 1010;
             }
-            else if (timer.seconds() >= 20) {
-                step = 2000;
+            else if (timer.seconds() >= 15) {
+                step = 2010;
 
             }
         } else if (step == 1010) {
